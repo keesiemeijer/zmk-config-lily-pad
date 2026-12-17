@@ -139,6 +139,8 @@
         // LT = Layer tap. Switch to layer on hold.
         // TD = Tap dance. TD1: first tap - T2: second tab - etc...
 
+        // Row 0
+
         // TD1: Play/Pause - TD2: Go to top of page/window
         r0_c0: tap_dance_r0c0 {
             compatible = "zmk,behavior-tap-dance";
@@ -162,7 +164,9 @@
             tapping-term-ms = <300>;
             bindings = <&kp K_MUTE>, <&kp LS(LA(LC(W)))>, <&kp LG(UP)>;
         };
-        
+
+        // Row 1
+
         // TD1: MEH 4 - TD1: MEH 5 - TD1: MEH 6
         r1_c0: tap_dance_r1c0 {
             compatible = "zmk,behavior-tap-dance";
@@ -186,6 +190,8 @@
             tapping-term-ms = <300>;
             bindings = <&kp LG(GRAVE)>, <&kp LS(LA(LC(G)))>;
         };
+
+        // Row 2
 
         // TD1: Open VS Code App - TD2: Move window to left
         r2_c0: tap_dance_r2c0 {
@@ -211,6 +217,9 @@
             bindings = <&kp LS(LA(LC(T)))>, <&kp LS(LA(LC(LG(RIGHT))))>;
         };
 
+
+        // Row 3
+
         // LT: layer 1 - TD1: open Browser - TD2: Open Browser at tab 1 - TD3: Open Browser at tab 2 - TD3: Open Browser at tab 3 - TD3: Open Browser at tab 9
         r3_c0: tap_dance_r3c0 {
             compatible = "zmk,behavior-tap-dance";
@@ -219,7 +228,7 @@
             bindings = <&lt 1 LS(LA(LC(B)))>, <&browser_tab_1>,<&browser_tab_2>,<&browser_tab_3>,<&browser_tab_9>;
         };
 
-        // LT: layer 2 - TD1: Finder: Downloads - TD2: Finder: Desktop - TD3: Finder go to bottom
+        // LT: layer 2 - TD1: Finder: Downloads - TD2: Finder: Desktop - TD3: Finder: User
         r3_c1: tap_dance_r3c1 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
@@ -228,7 +237,7 @@
         };
 
 
-        // LT: layer 3 - TD1: Finder: folders - TD2: Finder: Documents - TD3f: Go to bottom
+        // LT: layer 3 - TD1: Finder: folders - TD2: Finder: Documents - TD3: Go to bottom
         r3_c2: tap_dance_r3c2 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
@@ -244,11 +253,13 @@
         // LT = Layer tap . https://zmk.dev/docs/keymaps/behaviors/hold-tap#layer-tap
         // L1 = layer 1,  L2 = layer 2, etc...
 
+        // Layer 0
+
         // ╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
         // │ TD1: Play/Pause - TD2: Go to top of page/window                               │ TD1: Next track - TD2: Previous track - TD3: Finder go to top                          │ TD1: Mute - TD2: Alfred open workflow configuration - TD3: Go to top of page/window │
         // │ TD1: MEH 4 - TD1: MEH 5 - TD1: MEH 6                                          │ TD1: MEH 7 - TD1: MEH 8 - TD1: MEH 9                                                   │ TD1: Cycle App windows - TD2: Focus front window                                    │
         // │ TD1: Open VS Code App - TD2: Move window to left                              │ TD1: Open Sublime Text App - TD2: Window Full - TD3: Window resize                     │ TD1: Open Terminal App - TD2: Move window to right                                  │
-        // │ LT: layer 1 - TD: 1 to 4: open Browser - at tab 1 - at 2 - at 3 - at last tab │ LT: layer 2 - TD1: Finder: Downloads - TD2: Finder: Desktop - TD3: Finder go to bottom │ LT: layer 3 - TD1: Finder: folders - TD2: Finder: Documents                         │
+        // │ LT: layer 1 - TD: 1 to 4: open Browser - at tab 1 - at 2 - at 3 - at last tab │ LT: layer 2 - TD1: Finder: Downloads - TD2: Finder: Desktop - TD3: Finder: User        │ LT: layer 3 - TD1: Finder: folders - TD2: Finder: Documents                         │
         // ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
 
         default_layer {
@@ -261,6 +272,8 @@
             >;
             sensor-bindings = <&encoder_volume>;
         };
+
+        // Layer 1
 
         // TD = tap dance.
         // ╭─────────────────────────────────────────────────────────────╮
@@ -281,6 +294,8 @@
             sensor-bindings = <&encoder_volume>;
         };
 
+        // Layer 2
+
         // TD = tap dance.
         // ╭──────────────────────────────────────────────────────╮
         // │                  │ Finder top    │ top               │
@@ -292,13 +307,15 @@
         layer_2 {
             display-name = "Blender";
             bindings = <
-                &ind_bat           &kp LA(UP)   &kp LG(UP)
+                &tog 4             &kp LA(UP)   &kp LG(UP)
                 &trans             &kp LG(DOWN) &kp LG(DOWN)
                 &kp RC(RS(PG_UP))  &trans       &kp RC(RS(PG_DN))
                 &kp LA(LG(LEFT))   &trans       &kp LA(LG(RIGHT))
             >;
             sensor-bindings = <&encoder_volume>;
         };
+
+        // Layer 3
 
         // TD = tap dance.
         // ╭────────────────────────────────────────────────────────────────────────╮
@@ -315,6 +332,28 @@
                 &bt BT_CLR    &bootloader    &trans
                 &bt BT_SEL 0  &bt BT_SEL 1   &bt BT_SEL 2
                 &trans        &trans         &trans
+            >;
+            sensor-bindings = <&encoder_volume>;
+        };
+
+
+        // Layer 4
+
+        // TD = tap dance.
+        // ╭────────────────────╮
+        // │      │      │      │
+        // │      │      │      │
+        // │      │      │      │
+        // │      │      │      │
+        // ╰────────────────────╯
+
+        blender_layer {
+            display-name = "Blender";
+            bindings = <
+                 &kp LC(LA(LG(Z))) &kp LC(LA(LG(B)))  &trans
+                &kp LC(LA(LG(Q)))  &kp LC(LA(LG(W)))  &trans
+                &kp LC(LA(LG(A)))  LC(LA(LG(G)))  LC(LA(LG(F)))
+                &kp LS(TAB)  LC(LA(LG(T)))  LC(LA(LG(R)))
             >;
             sensor-bindings = <&encoder_volume>;
         };
