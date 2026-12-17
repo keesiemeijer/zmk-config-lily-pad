@@ -350,10 +350,10 @@
         blender_layer {
             display-name = "Blender";
             bindings = <
-                 &kp LC(LA(LG(Z))) &kp LC(LA(LG(B)))  &trans
+                &kp LC(LA(LG(Z)))  &kp LC(LA(LG(B)))  &trans
                 &kp LC(LA(LG(Q)))  &kp LC(LA(LG(W)))  &trans
-                &kp LC(LA(LG(A)))  LC(LA(LG(G)))  LC(LA(LG(F)))
-                &kp LS(TAB)  LC(LA(LG(T)))  LC(LA(LG(R)))
+                &kp LC(LA(LG(A)))  &kp LC(LA(LG(G)))  &kp LC(LA(LG(F)))
+                &kp LS(TAB)        &kp LC(LA(LG(T)))  &kp LC(LA(LG(R)))
             >;
             sensor-bindings = <&encoder_volume>;
         };
