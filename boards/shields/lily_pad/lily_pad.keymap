@@ -17,6 +17,10 @@
  */
 
 
+
+
+/ {
+
     combos {
         // Provide way back to the default layer (if toggled) 
         compatible = "zmk,combos";
@@ -26,8 +30,6 @@
             bindings = <&to 0>;
         };
     };
-
-/ {
 
     behaviors {
         // Encoder volume up and down
