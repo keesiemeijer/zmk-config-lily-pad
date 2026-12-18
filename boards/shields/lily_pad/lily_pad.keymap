@@ -16,6 +16,17 @@
  * +----+----+----+
  */
 
+
+    combos {
+        // Provide way back to the default layer (if toggled) 
+        compatible = "zmk,combos";
+        combo_esc {
+            timeout-ms = <50>;
+            key-positions = <9 10 11>;
+            bindings = <&to 0>;
+        };
+    };
+
 / {
 
     behaviors {
@@ -358,7 +369,7 @@
             sensor-bindings = <&encoder_volume>;
         };
 
-        // TD = tap dance.
+// TD = tap dance.
         // ╭────────────────────╮
         // │      │      │      │
         // │      │      │      │
