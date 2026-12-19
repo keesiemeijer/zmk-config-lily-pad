@@ -354,8 +354,8 @@
 
         // TD = tap dance.
         // ╭───────────────────────────────────────────────────────────────────╮
-        // │ select extend       │ select substract      │ remove measurements │
-        // │ auto merge vertices │ split edges and faces │ toggle edge length  │
+        // │ select extend       │ select substract      │ toggle edge length  │
+        // │ auto merge vertices │ split edges and faces │ remove measurements │
         // │ toggle snap menu    │ snap base closest     │ snap base active    │
         // │ toggle snap         │ snap vertex           │ snap edge           │
         // ╰───────────────────────────────────────────────────────────────────╯
@@ -363,10 +363,10 @@
         blender_layer {
             display-name = "Blender";
             bindings = <
-                &kp LC(LA(LG(Z)))  &kp LC(LA(LG(B)))  &kp LC(LA(LG(A)))
-                &kp LC(LA(LG(P)))  &kp LC(LA(LG(W)))  &kp LC(LA(LG(H)))
-                &kp LC(LS(TAB))    &kp LC(LA(LG(G)))  &kp LC(LA(LG(F)))
-                &kp LS(TAB)        &kp LC(LA(LG(T)))  &kp LC(LA(LG(R)))
+                &kp LC(LA(LG(T)))  &kp LC(LA(LG(A)))  &kp LC(LA(LG(F)))
+                &kp LC(LA(LG(S)))  &kp LC(LA(LG(D)))  &kp LC(LA(LG(G)))
+                &kp LC(LS(TAB))    &kp LC(LA(LG(R)))  &kp LC(LA(LG(E)))
+                &kp LS(TAB)        &kp LC(LA(LG(Q)))  &kp LC(LA(LG(W)))
             >;
             sensor-bindings = <&encoder_volume>;
         };
