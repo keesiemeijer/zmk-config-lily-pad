@@ -366,7 +366,7 @@
                 &kp LC(LA(LG(T)))  &kp LC(LA(LG(A)))  &kp LC(LA(LG(F)))
                 &kp LC(LA(LG(S)))  &kp LC(LA(LG(D)))  &kp LC(LA(LG(G)))
                 &kp LC(LS(TAB))    &kp LC(LA(LG(R)))  &kp LC(LA(LG(E)))
-                &kp LS(TAB)        &kp LC(LA(LG(Q)))  &kp LC(LA(LG(W)))
+                &kp LS(TAB)        &kp LC(LA(LG(Z)))  &kp LC(LA(LG(W)))
             >;
             sensor-bindings = <&encoder_volume>;
         };
